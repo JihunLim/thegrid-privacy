@@ -1,41 +1,46 @@
-# THE GRID — Privacy Policy Site
+# THE GRID — Support & Privacy
 
-THE GRID iOS 앱의 개인정보처리방침을 호스팅하는 정적 사이트입니다. 한국어/영어 탭 전환 지원.
+아이젠하워 매트릭스 기반 iOS 할 일 앱 **THE GRID**의 사용자 지원·법적 문서 저장소입니다.
 
-## 배포 방법 (GitHub Pages, 무료·5분)
+## 🆘 사용자 지원 / User Support
 
-### 1. GitHub에 새 repo 생성
-- https://github.com/new
-- Repository name: `thegrid-privacy` (권장)
-- Public 선택
-- "Add a README" 체크는 **해제** (이미 있음)
-- **Create repository**
+앱 사용 중 문제나 궁금한 점이 있으면 아래 방법으로 문의해주세요.
 
-### 2. 로컬에서 push
-```bash
-cd /Users/jhclaw/Documents/dev/theGrid/thegrid-privacy
-git init
-git add .
-git commit -m "chore: initial privacy policy site"
-git branch -M main
-git remote add origin https://github.com/<YOUR_USERNAME>/thegrid-privacy.git
-git push -u origin main
-```
+### 📮 [Issue 등록하기 →](https://github.com/JihunLim/thegrid-privacy/issues/new/choose)
+- 🐛 버그 신고
+- 💡 기능 제안
+- ❓ 질문
 
-### 3. GitHub Pages 활성화
-- repo → **Settings** → 좌측 **Pages**
-- Source: **Deploy from a branch**
-- Branch: **main** / **/(root)**
-- **Save**
-- 1~2분 기다리면 최상단에 URL 표시:
-  ```
-  https://<YOUR_USERNAME>.github.io/thegrid-privacy/
-  ```
+### ✉️ 이메일로 문의
+[jihundev94@gmail.com](mailto:jihundev94@gmail.com)
 
-### 4. App Store Connect에 등록
-이 URL을 아래 두 곳에 입력:
-- App Store Connect → **App Information** → **Privacy Policy URL**
-- 앱 내 설정 화면 (선택 사항, 링크 걸어두면 신뢰도 ↑)
+평일 기준 24~48시간 내에 답변 드립니다.
 
-## 업데이트
-방침 내용 바꾸고 싶을 땐 `index.html` 수정 → `git push` → 자동 재배포 (Jekyll 아님, 순수 HTML이라 즉시 반영).
+---
+
+## 🔒 개인정보처리방침 / Privacy Policy
+
+[jihunlim.github.io/thegrid-privacy](https://jihunlim.github.io/thegrid-privacy/) — 한국어 / English 지원
+
+---
+
+## 📱 앱 정보
+
+- **앱 이름**: THE GRID
+- **플랫폼**: iOS 13 이상
+- **개발자**: Jihun Lim
+- **최초 출시**: 2026년 4월
+
+## 주요 기능
+- 아이젠하워 4사분면 매트릭스 뷰
+- AI 자동 분류 (GPT-4o-mini)
+- Apple / Google 소셜 로그인
+- 통계 — Q2 집중도, 완료 기여도, 요일별 패턴
+- 홈 화면 위젯 (Small / Medium / Large)
+- 반복 할 일, 진행 단계 (2단계 / 3단계)
+- Apple 캘린더 양방향 연동
+- 로컬 알림
+
+---
+
+© 2026 Jihun Lim

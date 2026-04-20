@@ -1,0 +1,35 @@
+name: 🐛 버그 신고 / Bug report
+description: 앱에서 발견한 문제를 알려주세요.
+title: "[버그] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 어떤 문제가 발생했나요? / What happened?
+      description: 어떤 화면에서 어떤 동작을 했을 때 무슨 일이 생겼는지 적어주세요.
+      placeholder: 예) 매트릭스 탭에서 할 일을 Q1에서 Q2로 드래그했더니 앱이 종료됐어요.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 순서 / Steps to reproduce
+      placeholder: |
+        1. 로그인 → 매트릭스 탭
+        2. Q1 할 일을 길게 누르기
+        3. ...
+  - type: input
+    id: device
+    attributes:
+      label: iPhone 모델 · iOS 버전 / Device & iOS
+      placeholder: iPhone 15 Pro Max / iOS 18.2
+  - type: input
+    id: version
+    attributes:
+      label: 앱 버전 / App version
+      placeholder: 1.0.0
+  - type: textarea
+    id: extra
+    attributes:
+      label: 스크린샷 또는 영상 (선택) / Screenshots or video (optional)
