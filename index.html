@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE GRID — Privacy Policy / 개인정보처리방침</title>
+<style>
+:root {
+  --primary: #6366F1;
+  --text: #0F172A;
+  --muted: #64748B;
+  --bg: #FAFBFF;
+  --card: #FFFFFF;
+  --border: #E2E8F0;
+}
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 40px 20px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  background: var(--card);
+  border-radius: 16px;
+  padding: 48px 40px;
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.brand-mark {
+  width: 40px; height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-weight: 900; font-size: 22px;
+}
+.brand-name {
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+h1 { font-size: 28px; margin: 8px 0 4px; font-weight: 800; }
+.meta { color: var(--muted); font-size: 13px; margin-bottom: 32px; }
+h2 {
+  font-size: 18px;
+  margin-top: 36px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+  font-weight: 700;
+}
+p, li { font-size: 15px; }
+ul { padding-left: 22px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 20px;
+  font-size: 14px;
+}
+th, td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th {
+  background: rgba(99, 102, 241, 0.05);
+  font-weight: 700;
+  color: var(--primary);
+}
+a { color: var(--primary); }
+.tabs { display: flex; gap: 8px; margin-bottom: 24px; }
+.tabs button {
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.tabs button.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+.lang { display: none; }
+.lang.active { display: block; }
+footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <div class="brand-mark">#</div>
+    <div class="brand-name">THE GRID</div>
+  </div>
+  <div class="tabs">
+    <button class="active" onclick="setLang('ko', this)">한국어</button>
+    <button onclick="setLang('en', this)">English</button>
+  </div>
+
+  <!-- ============= KOREAN ============= -->
+  <section class="lang active" id="ko">
+    <h1>개인정보처리방침</h1>
+    <p class="meta">최종 업데이트: 2026년 4월 20일</p>
+    <p>THE GRID(이하 "앱")는 사용자의 개인정보를 소중히 여기며, 아래와 같이 최소한의 정보만 수집·이용합니다.</p>
+
+    <h2>1. 수집하는 정보</h2>
+    <table>
+      <tr><th>항목</th><th>수집 방법</th><th>목적</th></tr>
+      <tr><td>이메일 주소</td><td>Apple / Google 로그인</td><td>계정 식별, 기기 간 동기화</td></tr>
+      <tr><td>사용자 ID (UUID)</td><td>로그인 시 자동 생성</td><td>데이터 격리, 다기기 동기화</td></tr>
+      <tr><td>할 일 내용·사분면·마감일 등</td><td>사용자 입력</td><td>서비스 제공</td></tr>
+      <tr><td>광고 식별자 (IDFA)</td><td>OS 제공 (허용 시에만)</td><td>광고 개인화</td></tr>
+    </table>
+
+    <h2>2. 수집하지 않는 정보</h2>
+    <ul>
+      <li>이름, 전화번호, 주소 등 개인 식별 정보</li>
+      <li>위치 정보</li>
+      <li>연락처, 사진, 건강 데이터</li>
+      <li>마이크·카메라</li>
+      <li>브라우징 이력</li>
+    </ul>
+
+    <h2>3. 제3자 제공 / 처리 위탁</h2>
+    <table>
+      <tr><th>서비스</th><th>역할</th><th>처리 데이터</th></tr>
+      <tr><td>Supabase</td><td>클라우드 DB</td><td>사용자 ID, 이메일, 할 일</td></tr>
+      <tr><td>Apple Sign-In</td><td>인증</td><td>이메일</td></tr>
+      <tr><td>Google Sign-In</td><td>인증</td><td>이메일</td></tr>
+      <tr><td>OpenAI (GPT-4o-mini)</td><td>할 일 AI 분류</td><td>입력한 할 일 텍스트 (식별자 없이)</td></tr>
+      <tr><td>Google AdMob</td><td>네이티브 광고</td><td>광고 식별자 (허용 시)</td></tr>
+    </table>
+
+    <h2>4. 기기 접근 권한</h2>
+    <table>
+      <tr><th>권한</th><th>사용 이유</th><th>필수 여부</th></tr>
+      <tr><td>알림</td><td>마감일 알림 (오전 9시)</td><td>선택</td></tr>
+      <tr><td>캘린더</td><td>Apple 캘린더 이벤트 생성</td><td>선택</td></tr>
+      <tr><td>App Tracking</td><td>개인화 광고</td><td>선택 (거부해도 앱은 정상 동작)</td></tr>
+    </table>
+    <p>모든 권한은 사용자의 명시적 허용 후에만 사용되며, 거부해도 해당 기능만 비활성화됩니다.</p>
+
+    <h2>5. 보관 기간</h2>
+    <ul>
+      <li>계정 유지 기간 동안 보관</li>
+      <li>회원탈퇴 시: 연결된 모든 할 일 데이터 즉시 영구 삭제</li>
+    </ul>
+
+    <h2>6. 사용자 권리</h2>
+    <ul>
+      <li><b>열람/수정</b>: 앱 내에서 모든 데이터 직접 조회·수정 가능</li>
+      <li><b>삭제 / 회원탈퇴</b>: 설정 → 회원탈퇴 메뉴에서 언제든 계정·모든 데이터 영구 삭제 가능</li>
+      <li><b>동의 철회</b>: 위 기능으로 즉시 가능</li>
+    </ul>
+
+    <h2>7. 아동 개인정보</h2>
+    <p>본 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 의도적으로 수집하지 않습니다.</p>
+
+    <h2>8. 보안</h2>
+    <ul>
+      <li>모든 네트워크 통신은 HTTPS 암호화</li>
+      <li>Supabase Row-Level Security로 사용자별 데이터 격리</li>
+      <li>OpenAI 키, AdMob 키 등 자격 증명은 서버 측 Edge Function에 보관</li>
+    </ul>
+
+    <h2>9. 변경 사항</h2>
+    <p>개인정보처리방침이 변경될 경우, 본 페이지와 앱 내 공지를 통해 사전에 알려드립니다.</p>
+
+    <h2>10. 문의</h2>
+    <ul>
+      <li>이메일: <a href="mailto:jihundev94@gmail.com">jihundev94@gmail.com</a></li>
+      <li>개발자: Jihun Lim</li>
+    </ul>
+    <p class="meta">본 방침은 대한민국 개인정보 보호법 및 Apple App Store Review Guidelines 5.1을 준수합니다.</p>
+  </section>
+
+  <!-- ============= ENGLISH ============= -->
+  <section class="lang" id="en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: April 20, 2026</p>
+    <p>THE GRID ("the App") respects your privacy and collects only the minimum data required to provide the service.</p>
+
+    <h2>1. Information We Collect</h2>
+    <table>
+      <tr><th>Item</th><th>Source</th><th>Purpose</th></tr>
+      <tr><td>Email address</td><td>Apple / Google Sign-In</td><td>Account identification, cross-device sync</td></tr>
+      <tr><td>User ID (UUID)</td><td>Generated on sign-up</td><td>Data isolation, multi-device sync</td></tr>
+      <tr><td>To-do content, quadrant, due date</td><td>User input</td><td>Service delivery</td></tr>
+      <tr><td>Advertising ID (IDFA)</td><td>OS (only when permitted)</td><td>Personalized ads</td></tr>
+    </table>
+
+    <h2>2. Information We Do Not Collect</h2>
+    <ul>
+      <li>Name, phone number, address, or other personal identifiers</li>
+      <li>Location data</li>
+      <li>Contacts, photos, health data</li>
+      <li>Microphone, camera</li>
+      <li>Browsing history</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <table>
+      <tr><th>Service</th><th>Role</th><th>Data Processed</th></tr>
+      <tr><td>Supabase</td><td>Cloud database</td><td>User ID, email, to-dos</td></tr>
+      <tr><td>Apple Sign-In</td><td>Authentication</td><td>Email</td></tr>
+      <tr><td>Google Sign-In</td><td>Authentication</td><td>Email</td></tr>
+      <tr><td>OpenAI (GPT-4o-mini)</td><td>AI classification</td><td>To-do text only (no identifiers)</td></tr>
+      <tr><td>Google AdMob</td><td>Native advertising</td><td>Advertising ID (when permitted)</td></tr>
+    </table>
+
+    <h2>4. Device Permissions</h2>
+    <table>
+      <tr><th>Permission</th><th>Reason</th><th>Required</th></tr>
+      <tr><td>Notifications</td><td>Due-date reminders (9 AM)</td><td>Optional</td></tr>
+      <tr><td>Calendar</td><td>Create events in Apple Calendar</td><td>Optional</td></tr>
+      <tr><td>App Tracking</td><td>Personalized ads</td><td>Optional (app works fully without it)</td></tr>
+    </table>
+    <p>All permissions are used only after explicit consent. Declining only disables that specific feature.</p>
+
+    <h2>5. Data Retention</h2>
+    <ul>
+      <li>Retained while the account exists</li>
+      <li>Account deletion: all linked to-do data is permanently erased immediately</li>
+    </ul>
+
+    <h2>6. Your Rights</h2>
+    <ul>
+      <li><b>Access / Edit</b>: All data is directly viewable and editable within the app</li>
+      <li><b>Deletion</b>: Settings → Delete Account removes your account and all data permanently</li>
+      <li><b>Consent withdrawal</b>: Available instantly through the features above</li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>The App is not directed to children under 14 and does not knowingly collect their information.</p>
+
+    <h2>8. Security</h2>
+    <ul>
+      <li>All network traffic is encrypted via HTTPS</li>
+      <li>Per-user data isolation enforced by Supabase Row-Level Security</li>
+      <li>Secrets (OpenAI, AdMob, etc.) are stored server-side in Edge Functions</li>
+    </ul>
+
+    <h2>9. Changes</h2>
+    <p>We will notify you in advance of any material changes via this page and in-app notices.</p>
+
+    <h2>10. Contact</h2>
+    <ul>
+      <li>Email: <a href="mailto:jihundev94@gmail.com">jihundev94@gmail.com</a></li>
+      <li>Developer: Jihun Lim</li>
+    </ul>
+    <p class="meta">This policy complies with the Personal Information Protection Act (Korea) and Apple App Store Review Guidelines 5.1.</p>
+  </section>
+
+  <footer>© 2026 Jihun Lim · THE GRID</footer>
+</main>
+
+<script>
+function setLang(code, btn) {
+  document.querySelectorAll('.lang').forEach(el => el.classList.toggle('active', el.id === code));
+  document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('active', b === btn));
+  history.replaceState(null, '', '#' + code);
+}
+if (location.hash === '#en') setLang('en', document.querySelectorAll('.tabs button')[1]);
+</script>
+</body>
+</html>
