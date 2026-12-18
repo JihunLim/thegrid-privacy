@@ -121,155 +121,249 @@ footer {
   <!-- ============= KOREAN ============= -->
   <section class="lang active" id="ko">
     <h1>개인정보처리방침</h1>
-    <p class="meta">최종 업데이트: 2026년 4월 20일</p>
-    <p>THE GRID(이하 "앱")는 사용자의 개인정보를 소중히 여기며, 아래와 같이 최소한의 정보만 수집·이용합니다.</p>
+    <p class="meta">시행일·최종 업데이트: 2026년 12월 18일 (앱 3.2 기준)</p>
+    <p>THE GRID(이하 "앱")는 할 일을 정리하는 데 필요한 정보만 다룹니다. 이 문서는 앱이 어떤 정보를 어디로 보내고, 얼마나 보관하는지 설명합니다.</p>
 
-    <h2>1. 수집하는 정보</h2>
+    <h2>1. 수집·저장하는 정보</h2>
     <table>
-      <tr><th>항목</th><th>수집 방법</th><th>목적</th></tr>
-      <tr><td>이메일 주소</td><td>Apple / Google 로그인</td><td>계정 식별, 기기 간 동기화</td></tr>
-      <tr><td>사용자 ID (UUID)</td><td>로그인 시 자동 생성</td><td>데이터 격리, 다기기 동기화</td></tr>
-      <tr><td>할 일 내용·사분면·마감일 등</td><td>사용자 입력</td><td>서비스 제공</td></tr>
-      <tr><td>광고 식별자 (IDFA)</td><td>OS 제공 (허용 시에만)</td><td>광고 개인화</td></tr>
+      <tr><th>항목</th><th>수집 방법</th><th>이용 목적</th></tr>
+      <tr><td>이메일 주소, 사용자 ID(UUID), 로그인 계정 식별자</td><td>Apple 또는 Google 로그인</td><td>계정 식별, 기기 간 동기화. Google 로그인 때 Google이 주는 이름·프로필 사진 주소가 로그인 정보에 함께 저장될 수 있습니다. 앱은 Apple 로그인 때 이름을 요청할 수 있지만 서버에 저장하지 않습니다.</td></tr>
+      <tr><td>할 일과 관련 내용</td><td>사용자 입력</td><td>서비스 제공. 할 일 제목·메모·날짜·마감·알림 시각·반복 규칙, 공간·프로젝트·구간, 체크리스트, 태그, 하루 정리 메모, 캘린더 스티커, 화면 설정이 포함됩니다.</td></tr>
+      <tr><td>공유 정보</td><td>공유 기능 사용 시</td><td>공유 상대·공간 멤버, 초대 기록, 닉네임, 표시 색</td></tr>
+      <tr><td>앱 이용 기록</td><td>앱 사용 중 자동</td><td>기능 개선. 사용자 ID, 이벤트 이름(어떤 기능을 썼는지), 몇 가지 선택값(예: 어떤 목록을 열었는지), 앱 빌드 번호, 시각만 기록하며 할 일 내용은 넣지 않습니다. 외부 분석 업체를 쓰지 않고 앱 서버에만 저장합니다. 이 기록은 따로 끌 수 없습니다.</td></tr>
+      <tr><td>기기 정보</td><td>앱 실행 시 자동</td><td>기기 시간대, 앱 빌드 번호, 마지막 접속 시각(날짜 계산과 업데이트 안내)</td></tr>
+      <tr><td>AI 사용 기록</td><td>AI 기능 사용 시</td><td>하루 사용 한도 관리. 날짜·기능별 횟수와 어떤 기능을 언제 썼는지만 기록하고, 보낸 내용과 답은 저장하지 않습니다.</td></tr>
+      <tr><td>서버 접속 기록</td><td>앱이 서버에 접속할 때 자동</td><td>보안과 장애 대응. IP 주소, 기기·앱 정보(User-Agent), 접속 시각이 서버 로그에 남습니다.</td></tr>
+      <tr><td>이전 버전 설정</td><td>2.x에서 3.x로 옮겨 온 경우</td><td>이전 화면 설정을 옮기기 위한 옛 설정과 기기별 임의 번호</td></tr>
     </table>
+    <p>위 정보는 이용자에게 서비스를 제공하는 목적으로만 쓰며, 법령에 따른 경우를 빼고 다른 회사에 팔거나 제공하지 않습니다.</p>
 
     <h2>2. 수집하지 않는 정보</h2>
     <ul>
-      <li>이름, 전화번호, 주소 등 개인 식별 정보</li>
-      <li>위치 정보</li>
-      <li>연락처, 사진, 건강 데이터</li>
-      <li>마이크·카메라</li>
-      <li>브라우징 이력</li>
+      <li>전화번호, 주소, 연락처, 건강 정보, 결제 정보</li>
+      <li>광고 식별자(IDFA/광고 ID) — 3.x 앱에는 광고와 추적 기능이 없습니다. 단, 이전 버전(App Store 2.6 이하, Google Play 2.5 이하)에는 Google AdMob 광고가 들어 있어, iPhone은 추적을 허용한 경우, Android는 기기에서 광고 ID를 지우거나 끄지 않았다면 광고 식별자가 Google로 전송됩니다.</li>
+      <li>위치 기록 — 날씨를 볼 때만 현재 위치를 쓰고 저장하지 않습니다(아래 4번). 단, 비서의 "사진에서 일정"에 쓴 사진에 촬영 위치가 들어 있으면 사진과 함께 전송될 수 있습니다(아래 3번).</li>
+      <li>녹음 파일 — 음성은 글로 바꾸는 데만 쓰고 저장하지 않습니다(아래 3번)</li>
     </ul>
 
-    <h2>3. 제3자 제공 / 처리 위탁</h2>
+    <h2>3. AI 기능 (Anthropic Claude)</h2>
+    <p>그리디(AI 코치), 비서, 한 장씩 정리의 AI 제안은 Anthropic PBC의 Claude 모델을 씁니다. 3.2 이상 앱은 이 기능을 처음 쓸 때 무엇을 보내는지 보여 주고 <b>동의를 받은 뒤에만</b> 보냅니다. 동의하지 않아도 다른 기능은 모두 쓸 수 있고, <b>설정 &gt; AI</b>에서 언제든 동의를 거두거나 다시 켤 수 있습니다.</p>
     <table>
-      <tr><th>서비스</th><th>역할</th><th>처리 데이터</th></tr>
-      <tr><td>Supabase</td><td>클라우드 DB</td><td>사용자 ID, 이메일, 할 일</td></tr>
-      <tr><td>Apple Sign-In</td><td>인증</td><td>이메일</td></tr>
-      <tr><td>Google Sign-In</td><td>인증</td><td>이메일</td></tr>
-      <tr><td>OpenAI (GPT-4o-mini)</td><td>할 일 AI 분류</td><td>입력한 할 일 텍스트 (식별자 없이)</td></tr>
-      <tr><td>Google AdMob</td><td>네이티브 광고</td><td>광고 식별자 (허용 시)</td></tr>
+      <tr><th>기능</th><th>Anthropic으로 가는 내용</th></tr>
+      <tr><td>그리디 대화·음성 정리</td><td>오늘·나중에 할 일·마감 지난 할 일의 제목, 마감일, 미룬 날수, 집중 표시, 프로젝트 이름 / 오늘 끝낸 일과 앞으로 7일 할 일·일정 제목 / 오늘 일정의 제목과 시각 / 담아둔 일·보류한 일 개수(음성 정리 때는 담아둔 일 제목 최대 20개) / 언어, 날짜와 지금 시각, 목록 안에서 항목을 구별하는 임시 번호 / 사용자가 쓰거나 말한 내용, 쪼개기를 부탁한 할 일의 체크리스트 제목</td></tr>
+      <tr><td>비서</td><td>여러 건 정리에 쓴 글 / 코치에게 쓴 글과 위의 할 일 목록 정보 / "사진에서 일정"에서 찍거나 고른 사진(사진에 들어 있는 촬영 위치·시각 같은 정보 포함)</td></tr>
+      <tr><td>한 장씩 정리 AI 제안</td><td>그 카드의 제목, 메모, 미룬 날수</td></tr>
     </table>
+    <ul>
+      <li><b>경로</b>: 앱 → 앱 서버(Supabase Edge Function) → Anthropic. 이메일, 사용자 ID 같은 계정 식별 정보는 Anthropic에 보내지 않습니다.</li>
+      <li><b>보내지 않는 것(3.2 이상)</b>: 다른 사람에게 공유받은 항목, 기기 캘린더·Google 캘린더에서 읽은 일정</li>
+      <li><b>앱 서버의 보관</b>: 앱 서버는 AI에 보낸 내용과 답의 본문, 사진을 저장하지 않습니다. 사용 횟수, 어떤 기능을 언제 썼는지, 처리 시간·글자 수만 기록합니다.</li>
+      <li><b>Anthropic의 보관</b>: Anthropic의 상용 API 약관에 따라 모델 학습에 쓰이지 않으며, 입력과 출력(사진 포함)은 원칙적으로 30일 안에 삭제됩니다(정책 위반 조사·법적 의무가 있는 경우는 예외). 자세한 내용은 <a href="https://privacy.claude.com/" target="_blank" rel="noopener">Anthropic Privacy Center</a>를 참고하세요.</li>
+      <li><b>기기에 남는 것</b>: 그리디가 그날 처음 건넨 인사말은 같은 날 다시 열 때 쓰려고 기기에만 저장합니다.</li>
+      <li><b>음성</b>: 그리디 음성 정리(iPhone)는 Apple 음성 인식으로 말을 글로 바꿉니다. 이때 음성은 Apple 서버에서 처리될 수 있으며, Apple의 개인정보 처리방침을 따릅니다. 앱은 녹음 파일을 저장하지 않고, 바뀐 글만 위와 같이 Anthropic으로 보냅니다.</li>
+      <li><b>이전 버전</b>: 3.2보다 낮은 버전(App Store 2.6 이하, Google Play 2.5 이하)에는 이 동의 절차가 없습니다. 이 버전들은 할 일을 추가할 때 칸을 고르지 않으면(기본값) AI 자동 분류로 제목을 보내고, 오늘의 코칭·AI 코치·캘린더 인식을 쓸 때 할 일 내용(제목, 시각, 분류 등)과 입력한 글·사진을 같은 경로로 Anthropic에 보냅니다. 원하지 않으면 최신 버전으로 업데이트해 주세요.</li>
+    </ul>
 
-    <h2>4. 기기 접근 권한</h2>
+    <h2>4. 처리 위탁과 국외 이전</h2>
+    <p>앱은 서비스를 위해 아래 업체에 처리를 맡기며, 해당 기능을 쓸 때 정보가 국외로 전송됩니다. 각 업체는 계약·약관에 따라 정보를 보호하며 각자의 개인정보 처리방침을 따릅니다. 이 밖에 제3자에게 개인정보를 제공하지 않습니다.</p>
+    <table>
+      <tr><th>받는 곳 (국가, 연락처)</th><th>목적</th><th>전송 항목</th><th>보유 기간</th></tr>
+      <tr><td>Supabase Inc. (미국 법인. 데이터베이스: 일본 도쿄 AWS, Edge Function: 요청과 가까운 지역) · privacy@supabase.io</td><td>앱 서버·데이터베이스·로그인·Edge Function (수탁)</td><td>1번의 정보, AI 기능 사용 시 3번의 내용(저장하지 않고 전달만)</td><td>회원탈퇴 때까지. 서버 로그는 플랫폼 보관 기간 뒤 자동 삭제</td></tr>
+      <tr><td>Anthropic PBC (미국) · privacy@anthropic.com</td><td>AI 기능 (수탁)</td><td>3번의 내용(3.2 이상은 동의한 경우만)</td><td>원칙적으로 30일 이내 삭제</td></tr>
+      <tr><td>Apple Inc. (미국)</td><td>Apple 로그인, 날씨(WeatherKit, iPhone), 음성 인식(iPhone)</td><td>이메일 / 현재 위치 좌표 / 음성</td><td>Apple 정책에 따름</td></tr>
+      <tr><td>Google LLC (미국)</td><td>Google 로그인, Google 캘린더 연동(Android), 글꼴 내려받기, 이전 버전 광고(AdMob)</td><td>이메일 / 아래 5번의 캘린더 정보 / 글꼴을 받을 때의 IP 주소 / 이전 버전의 광고 식별자</td><td>Google 정책에 따름</td></tr>
+      <tr><td>OpenMeteo GmbH (스위스, 서버: 유럽·북미)</td><td>날씨(Android)</td><td>현재 위치 좌표</td><td>OpenMeteo 정책에 따름</td></tr>
+    </table>
+    <ul>
+      <li>위치 좌표는 날씨를 받아 오는 데만 쓰며 앱 서버에 보내거나 저장하지 않습니다.</li>
+      <li>전송 시기·방법: 각 기능을 쓸 때 암호화된 네트워크(HTTPS)로 전송합니다. 국외 이전을 원하지 않으면 해당 기능(AI, 날씨, 캘린더 연동, 음성)을 쓰지 않으면 됩니다. 단, 앱 서버(Supabase)와 앱을 처음 켤 때의 글꼴 내려받기(Google)는 서비스에 필요해 끌 수 없습니다.</li>
+    </ul>
+
+    <h2>5. 기기 권한과 기기 안의 정보</h2>
     <table>
       <tr><th>권한</th><th>사용 이유</th><th>필수 여부</th></tr>
-      <tr><td>알림</td><td>마감일 알림 (오전 9시)</td><td>선택</td></tr>
-      <tr><td>캘린더</td><td>Apple 캘린더 이벤트 생성</td><td>선택</td></tr>
-      <tr><td>App Tracking</td><td>개인화 광고</td><td>선택 (거부해도 앱은 정상 동작)</td></tr>
+      <tr><td>알림</td><td>할 일 알림, 저녁 알림 (기기 안에서 예약)</td><td>선택</td></tr>
+      <tr><td>캘린더 (iPhone)</td><td>기기 캘린더 일정을 앱에 보여 주고, 할 일(설정에 따라 공유받은 할 일 포함)을 기기 캘린더에 등록. 앱 서버로 보내지 않습니다.</td><td>선택</td></tr>
+      <tr><td>Google 캘린더 (Android)</td><td><code>calendar.events</code> 권한으로 기본 캘린더의 일정을 읽어 앱에 보여 주고, 할 일 제목·시각을 일정으로 등록·수정·삭제. 앱 서버나 AI로 보내지 않습니다.</td><td>선택</td></tr>
+      <tr><td>위치</td><td>현재 날씨 표시. 앱은 낮은 정확도로 요청하지만, Android에서는 정확한 위치 허용 여부를 묻는 창이 뜰 수 있습니다.</td><td>선택</td></tr>
+      <tr><td>카메라·사진</td><td>비서의 "사진에서 일정"용 사진 촬영·선택, 공유 초대 QR 코드 읽기(기기 안에서 처리)</td><td>선택</td></tr>
+      <tr><td>마이크·음성 인식 (iPhone)</td><td>그리디 음성 정리</td><td>선택</td></tr>
     </table>
-    <p>모든 권한은 사용자의 명시적 허용 후에만 사용되며, 거부해도 해당 기능만 비활성화됩니다.</p>
+    <p>권한은 사용자가 허용한 뒤에만 쓰며, 거부하면 그 기능만 꺼집니다. 홈 화면 위젯에 보이는 할 일·일정, 최근 찾기, 작성 중인 하루 정리 메모, AI 동의 여부는 기기 안에만 저장됩니다. 오프라인일 때의 변경 내용은 연결될 때까지 기기에 두었다가 앱 서버로 보냅니다. Google 캘린더 데이터는 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>의 제한적 사용(Limited Use) 요건을 따릅니다.</p>
 
-    <h2>5. 보관 기간</h2>
+    <h2>6. 공유 기능</h2>
     <ul>
-      <li>계정 유지 기간 동안 보관</li>
-      <li>회원탈퇴 시: 연결된 모든 할 일 데이터 즉시 영구 삭제</li>
+      <li>캘린더 공유나 공유 공간을 쓰면, 상대방은 공유한 할 일(제목·메모·날짜·체크리스트 등)과 공유 공간의 항목·공간 메모를 볼 수 있고, 편집 권한을 준 경우 고치거나 완료할 수 있습니다.</li>
+      <li>공유 상대와 같은 공간 멤버에게는 내 닉네임, 표시 색, <b>이메일 주소</b>가 전달됩니다. 이메일을 알리고 싶지 않은 상대와는 공유하지 마세요.</li>
+      <li>초대 링크는 한 번만 쓸 수 있고, 공간 초대는 7일 뒤 만료됩니다.</li>
     </ul>
 
-    <h2>6. 사용자 권리</h2>
+    <h2>7. 보관 기간과 파기</h2>
     <ul>
-      <li><b>열람/수정</b>: 앱 내에서 모든 데이터 직접 조회·수정 가능</li>
-      <li><b>삭제 / 회원탈퇴</b>: 설정 → 회원탈퇴 메뉴에서 언제든 계정·모든 데이터 영구 삭제 가능</li>
-      <li><b>동의 철회</b>: 위 기능으로 즉시 가능</li>
+      <li>서버의 정보는 계정을 유지하는 동안 보관합니다. 앱 이용 기록과 AI 사용 기록도 같습니다.</li>
+      <li>앱에서 지운 공간·프로젝트·구간·체크리스트·태그·반복 규칙은 되돌리기를 위해 서버에 '지움' 표시로 남았다가 회원탈퇴 때 함께 삭제됩니다. 3.0 전환 때 만든 할 일 백업 사본도 계정이 있는 동안 보관합니다. 바로 완전 삭제를 원하면 아래 이메일로 요청해 주세요.</li>
+      <li><b>회원탈퇴</b>(설정 &gt; 회원탈퇴) 시 계정과 서버의 데이터를 삭제하며, 백업에서는 30일 안에 사라집니다. 내가 만든 공유 공간은 다른 멤버에게서도 사라지고(그들의 할 일은 공간 밖으로 옮겨짐), 다른 사람 공간에 내가 담은 항목과 캘린더 공유도 함께 삭제되며, 다른 사람의 항목에 담당자로 지정된 기록은 비워집니다. 이 기기의 AI 동의 기록도 지웁니다. 자세한 방법은 <a href="delete-account.html">계정 및 데이터 삭제 안내</a>를 참고하세요.</li>
+      <li>이미 기기 캘린더나 Google 캘린더에 등록된 일정, 그리고 그 밖의 기기 안 정보(위 5번)는 탈퇴해도 자동으로 지워지지 않습니다. 앱을 지우거나 캘린더에서 직접 삭제하세요. Google 캘린더 접근 권한은 Google 계정 설정 &gt; 보안 &gt; 서드 파티 앱 연결에서 끊을 수 있습니다.</li>
+      <li><b>파기 방법</b>: 전자 파일 형태의 정보는 다시 살릴 수 없는 방법으로 데이터베이스에서 삭제합니다. 종이 문서로는 개인정보를 보관하지 않습니다.</li>
     </ul>
 
-    <h2>7. 아동 개인정보</h2>
+    <h2>8. 이용자 권리</h2>
+    <ul>
+      <li><b>열람·정정·삭제</b>: 앱에서 직접 조회·수정·삭제할 수 있고, 회원탈퇴로 계정 전체를 지울 수 있습니다.</li>
+      <li><b>AI 동의 철회</b>: 설정 &gt; AI에서 언제든 끌 수 있습니다.</li>
+      <li><b>권한 철회</b>: 기기 설정에서 위치·캘린더·카메라·마이크·알림 권한을 끌 수 있습니다.</li>
+      <li>그 밖의 열람·정정·삭제·처리정지 요청은 아래 이메일로 보내 주세요. 10일 안에 처리하고 결과를 알려 드립니다.</li>
+    </ul>
+
+    <h2>9. 아동 개인정보</h2>
     <p>본 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 의도적으로 수집하지 않습니다.</p>
 
-    <h2>8. 보안</h2>
+    <h2>10. 보안</h2>
     <ul>
-      <li>모든 네트워크 통신은 HTTPS 암호화</li>
-      <li>Supabase Row-Level Security로 사용자별 데이터 격리</li>
-      <li>OpenAI 키, AdMob 키 등 자격 증명은 서버 측 Edge Function에 보관</li>
+      <li>모든 네트워크 통신은 HTTPS로 암호화됩니다.</li>
+      <li>Supabase 행 단위 보안(Row-Level Security)으로 사용자별 데이터를 분리합니다.</li>
+      <li>AI 서비스 키 같은 자격 증명은 앱이 아닌 서버(Edge Function)에만 둡니다.</li>
     </ul>
 
-    <h2>9. 변경 사항</h2>
-    <p>개인정보처리방침이 변경될 경우, 본 페이지와 앱 내 공지를 통해 사전에 알려드립니다.</p>
-
-    <h2>10. 문의</h2>
+    <h2>11. 권익침해 구제 방법</h2>
+    <p>개인정보 침해에 대한 신고나 상담이 필요하면 아래 기관에 문의할 수 있습니다.</p>
     <ul>
+      <li>개인정보분쟁조정위원회: 1833-6972 (www.kopico.go.kr)</li>
+      <li>개인정보침해신고센터: 118 (privacy.kisa.or.kr)</li>
+      <li>대검찰청: 1301 (www.spo.go.kr)</li>
+      <li>경찰청: 182 (ecrm.police.go.kr)</li>
+    </ul>
+
+    <h2>12. 변경 사항</h2>
+    <p>이 방침이 바뀌면 이 페이지에 알리고, 중요한 변경은 앱 안에서도 알려 드립니다. AI로 보내는 내용이 바뀌면 앱에서 동의를 다시 받습니다. 이전 방침은 <a href="https://github.com/JihunLim/thegrid-privacy/commits/main/index.html" target="_blank" rel="noopener">변경 기록</a>에서 볼 수 있습니다.</p>
+
+    <h2>13. 개인정보 보호책임자·문의</h2>
+    <ul>
+      <li>개인정보 보호책임자: Jihun Lim (개발자)</li>
       <li>이메일: <a href="mailto:jihundev94@gmail.com">jihundev94@gmail.com</a></li>
-      <li>개발자: Jihun Lim</li>
     </ul>
-    <p class="meta">본 방침은 대한민국 개인정보 보호법 및 Apple App Store Review Guidelines 5.1을 준수합니다.</p>
+    <p class="meta">본 방침은 대한민국 개인정보 보호법과 Apple App Store 심사 지침 5.1을 따릅니다.</p>
   </section>
 
   <!-- ============= ENGLISH ============= -->
   <section class="lang" id="en">
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: April 20, 2026</p>
-    <p>THE GRID ("the App") respects your privacy and collects only the minimum data required to provide the service.</p>
+    <p class="meta">Effective and last updated: December 18, 2026 (app version 3.2)</p>
+    <p>THE GRID ("the App") handles only the information needed to organize your to-dos. This page explains what the App sends, where it goes, and how long it is kept.</p>
 
-    <h2>1. Information We Collect</h2>
+    <h2>1. Information We Collect and Store</h2>
     <table>
-      <tr><th>Item</th><th>Source</th><th>Purpose</th></tr>
-      <tr><td>Email address</td><td>Apple / Google Sign-In</td><td>Account identification, cross-device sync</td></tr>
-      <tr><td>User ID (UUID)</td><td>Generated on sign-up</td><td>Data isolation, multi-device sync</td></tr>
-      <tr><td>To-do content, quadrant, due date</td><td>User input</td><td>Service delivery</td></tr>
-      <tr><td>Advertising ID (IDFA)</td><td>OS (only when permitted)</td><td>Personalized ads</td></tr>
+      <tr><th>Data</th><th>Source</th><th>Purpose</th></tr>
+      <tr><td>Email address, user ID (UUID), sign-in account identifier</td><td>Sign in with Apple or Google</td><td>Account identification and cross-device sync. With Google sign-in, the name and profile photo URL provided by Google may be saved with your sign-in record. The App may request your name through Sign in with Apple, but does not store it on the server.</td></tr>
+      <tr><td>To-dos and related content</td><td>Your input</td><td>Providing the service: to-do titles, notes, dates, deadlines, reminder times, repeat rules, spaces, projects, sections, checklists, tags, Day wrap notes, calendar stickers and display settings.</td></tr>
+      <tr><td>Sharing data</td><td>When you use sharing</td><td>Share partners and space members, invitations, nickname, display color</td></tr>
+      <tr><td>Usage events</td><td>Automatically while using the App</td><td>Improving the App. We record only your user ID, event names (which feature was used), a few option values (such as which list was opened), the app build number and a timestamp — never the content of your to-dos. No third-party analytics provider is used; events are stored only on our own server. These events cannot be turned off separately.</td></tr>
+      <tr><td>Device information</td><td>Automatically on launch</td><td>Device time zone, app build number and last-seen time (for date calculations and update notices)</td></tr>
+      <tr><td>AI usage records</td><td>When you use AI features</td><td>Enforcing daily limits. We record only counts per day and feature and which feature was used when — never what was sent or the replies.</td></tr>
+      <tr><td>Server access logs</td><td>Automatically when the App connects to the server</td><td>Security and troubleshooting: IP address, device/app information (User-Agent) and access time are kept in server logs.</td></tr>
+      <tr><td>Settings from older versions</td><td>If you moved from 2.x to 3.x</td><td>Old display settings and a random per-device identifier, kept to carry your settings over</td></tr>
     </table>
+    <p>This information is used only to provide the service to you. We do not sell it or provide it to other companies except as required by law.</p>
 
     <h2>2. Information We Do Not Collect</h2>
     <ul>
-      <li>Name, phone number, address, or other personal identifiers</li>
-      <li>Location data</li>
-      <li>Contacts, photos, health data</li>
-      <li>Microphone, camera</li>
-      <li>Browsing history</li>
+      <li>Phone number, postal address, contacts, health or payment information</li>
+      <li>Advertising identifiers (IDFA / Advertising ID) — version 3.x of the App has no ads and no tracking. Older versions (App Store 2.6 and earlier, Google Play 2.5 and earlier) include Google AdMob ads and send the advertising identifier to Google — on iPhone if you allowed tracking, and on Android unless you deleted or turned off your Advertising ID.</li>
+      <li>Location history — your current location is used only to fetch the weather and is not stored (see section 4). However, if a photo used in the Assistant's "Events from a photo" contains its capture location, that may be sent with the photo (see section 3).</li>
+      <li>Audio recordings — speech is only converted to text and is not stored (see section 3)</li>
     </ul>
 
-    <h2>3. Third-Party Services</h2>
+    <h2>3. AI Features (Anthropic Claude)</h2>
+    <p>Griddy (the AI coach), the Assistant and AI suggestions in "One card at a time" use Claude models from Anthropic PBC. From version 3.2, the first time you use them, the App shows what will be sent and sends it <b>only after you agree</b>. If you decline, every other feature keeps working, and you can withdraw or give consent at any time in <b>Settings &gt; AI</b>.</p>
     <table>
-      <tr><th>Service</th><th>Role</th><th>Data Processed</th></tr>
-      <tr><td>Supabase</td><td>Cloud database</td><td>User ID, email, to-dos</td></tr>
-      <tr><td>Apple Sign-In</td><td>Authentication</td><td>Email</td></tr>
-      <tr><td>Google Sign-In</td><td>Authentication</td><td>Email</td></tr>
-      <tr><td>OpenAI (GPT-4o-mini)</td><td>AI classification</td><td>To-do text only (no identifiers)</td></tr>
-      <tr><td>Google AdMob</td><td>Native advertising</td><td>Advertising ID (when permitted)</td></tr>
+      <tr><th>Feature</th><th>What is sent to Anthropic</th></tr>
+      <tr><td>Griddy chat and voice planning</td><td>Titles, deadlines, days rolled over, focus marks and project names of your Today, Later today and overdue to-dos / titles of to-dos done today and of to-dos and events in the next 7 days / titles and times of today's events / counts of Tray and Parked items (for voice planning, up to 20 Tray titles) / language, date and current time, and temporary numbers that tell items apart in the list / what you type or say, and the checklist titles of a to-do you ask Griddy to break down</td></tr>
+      <tr><td>Assistant</td><td>Text you enter in "Sort out several" / messages to the coach together with the to-do information above / photos you take or pick in "Events from a photo" (including information embedded in the photo, such as capture location and time)</td></tr>
+      <tr><td>"One card at a time" AI suggestion</td><td>That card's title, notes and days rolled over</td></tr>
     </table>
+    <ul>
+      <li><b>Path</b>: App → our server (Supabase Edge Function) → Anthropic. Account identifiers such as your email or user ID are not sent to Anthropic.</li>
+      <li><b>Not sent (3.2 and later)</b>: items shared with you by other people, and events read from your device calendar or Google Calendar.</li>
+      <li><b>Our server</b>: does not store the content sent to the AI, its replies, or photos. It records only usage counts, which feature was used when, processing time and text length.</li>
+      <li><b>Anthropic</b>: under Anthropic's commercial API terms, the data is not used to train models, and inputs and outputs (including photos) are generally deleted within 30 days (except where needed to enforce its usage policy or comply with law). See the <a href="https://privacy.claude.com/" target="_blank" rel="noopener">Anthropic Privacy Center</a>.</li>
+      <li><b>Kept on your device</b>: Griddy's first greeting of the day is cached on your device only, so it can be shown again that day.</li>
+      <li><b>Voice</b>: Griddy voice planning (iPhone) uses Apple speech recognition to turn speech into text; your voice may be processed on Apple's servers under Apple's privacy policy. The App stores no recordings and sends only the resulting text to Anthropic as described above.</li>
+      <li><b>Older versions</b>: versions before 3.2 (App Store 2.6 and earlier, Google Play 2.5 and earlier) have no consent step. They send a to-do's title for AI Auto-Sort whenever you add one without choosing a quadrant (the default), and send to-do content (titles, times, categories, etc.) plus the text and photos you enter when you use Today's Coaching, AI Coach or Scan calendar, over the same path to Anthropic. If you do not want this, please update to the latest version.</li>
+    </ul>
 
-    <h2>4. Device Permissions</h2>
+    <h2>4. Processors and International Transfers</h2>
+    <p>The App entrusts processing to the companies below, and data is transferred abroad when you use the related feature. Each company protects the data under its contract or terms and follows its own privacy policy. We do not provide personal information to any other third party.</p>
+    <table>
+      <tr><th>Recipient (country, contact)</th><th>Purpose</th><th>Data</th><th>Retention</th></tr>
+      <tr><td>Supabase Inc. (US company; database: Tokyo, Japan on AWS; Edge Functions: region near the request) · privacy@supabase.io</td><td>App server, database, sign-in, Edge Functions (processor)</td><td>Section 1 data; section 3 content when you use AI (passed through, not stored)</td><td>Until account deletion; server logs are deleted automatically after the platform's retention period</td></tr>
+      <tr><td>Anthropic PBC (USA) · privacy@anthropic.com</td><td>AI features (processor)</td><td>Section 3 content (from 3.2, only with your consent)</td><td>Generally deleted within 30 days</td></tr>
+      <tr><td>Apple Inc. (USA)</td><td>Sign in with Apple, weather (WeatherKit, iPhone), speech recognition (iPhone)</td><td>Email / current location coordinates / voice</td><td>Per Apple's policy</td></tr>
+      <tr><td>Google LLC (USA)</td><td>Google Sign-In, Google Calendar (Android), font download, ads in older versions (AdMob)</td><td>Email / calendar data in section 5 / IP address when fonts are downloaded / advertising ID in older versions</td><td>Per Google's policy</td></tr>
+      <tr><td>OpenMeteo GmbH (Switzerland; servers in Europe and North America)</td><td>Weather (Android)</td><td>Current location coordinates</td><td>Per OpenMeteo's policy</td></tr>
+    </table>
+    <ul>
+      <li>Location coordinates are used only to fetch the weather; they are not sent to or stored on our server.</li>
+      <li>Data is transferred over encrypted connections (HTTPS) when you use each feature. If you do not want a transfer, do not use that feature (AI, weather, calendar sync, voice). Our app server (Supabase) and the font download when the App first starts (Google) are required for the service and cannot be turned off.</li>
+    </ul>
+
+    <h2>5. Device Permissions and On-Device Data</h2>
     <table>
       <tr><th>Permission</th><th>Reason</th><th>Required</th></tr>
-      <tr><td>Notifications</td><td>Due-date reminders (9 AM)</td><td>Optional</td></tr>
-      <tr><td>Calendar</td><td>Create events in Apple Calendar</td><td>Optional</td></tr>
-      <tr><td>App Tracking</td><td>Personalized ads</td><td>Optional (app works fully without it)</td></tr>
+      <tr><td>Notifications</td><td>To-do and evening reminders (scheduled on the device)</td><td>Optional</td></tr>
+      <tr><td>Calendar (iPhone)</td><td>Show device calendar events in the App and add to-dos (including shared to-dos, depending on your settings) to the device calendar. Not sent to our server.</td><td>Optional</td></tr>
+      <tr><td>Google Calendar (Android)</td><td>With the <code>calendar.events</code> scope, read events from your primary calendar to show them in the App, and create, update or delete events for your to-dos (title and time). Not sent to our server or to the AI.</td><td>Optional</td></tr>
+      <tr><td>Location</td><td>Show current weather. The App requests low accuracy, but on Android you may be asked whether to allow precise location.</td><td>Optional</td></tr>
+      <tr><td>Camera &amp; photos</td><td>Take or pick photos for the Assistant's "Events from a photo", and scan share-invite QR codes (processed on the device)</td><td>Optional</td></tr>
+      <tr><td>Microphone &amp; speech recognition (iPhone)</td><td>Griddy voice planning</td><td>Optional</td></tr>
     </table>
-    <p>All permissions are used only after explicit consent. Declining only disables that specific feature.</p>
+    <p>Permissions are used only after you allow them; declining disables only that feature. To-dos and events shown in home-screen widgets, recent searches, Day wrap note drafts and your AI consent choice are stored only on your device. Changes made while offline are kept on the device until you are back online and then sent to our server. Use of Google Calendar data complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-    <h2>5. Data Retention</h2>
+    <h2>6. Sharing</h2>
     <ul>
-      <li>Retained while the account exists</li>
-      <li>Account deletion: all linked to-do data is permanently erased immediately</li>
+      <li>When you share your calendar or a space, the other person can see the to-dos you shared (title, notes, dates, checklists, etc.) and the items and notes of shared spaces, and can edit or complete them if you gave edit permission.</li>
+      <li>Share partners and members of the same space receive your nickname, display color and <b>email address</b>. Do not share with someone you do not want to know your email.</li>
+      <li>Invite links work once, and space invitations expire after 7 days.</li>
     </ul>
 
-    <h2>6. Your Rights</h2>
+    <h2>7. Retention and Destruction</h2>
     <ul>
-      <li><b>Access / Edit</b>: All data is directly viewable and editable within the app</li>
-      <li><b>Deletion</b>: Settings → Delete Account removes your account and all data permanently</li>
-      <li><b>Consent withdrawal</b>: Available instantly through the features above</li>
+      <li>Server data is kept while your account exists, including usage events and AI usage records.</li>
+      <li>Spaces, projects, sections, checklists, tags and repeat rules you delete in the App stay on the server marked as deleted, so they can be restored, and are removed when you delete your account. A backup copy of your to-dos made during the move to 3.0 is also kept while your account exists. Email us below if you want them erased right away.</li>
+      <li><b>Deleting your account</b> (Settings &gt; Delete Account) deletes your account and server data; backups are purged within 30 days. Shared spaces you created disappear for other members too (their to-dos are moved out of the space); items you added to other people's spaces and your calendar shares are deleted; and where you were assigned to someone else's item, that assignment is cleared. Your AI consent record on this device is also removed. See <a href="delete-account.html">Account &amp; Data Deletion</a>.</li>
+      <li>Events already added to your device calendar or Google Calendar, and other on-device data (section 5), are not removed automatically. Delete the App or remove them from your calendar yourself. You can revoke Google Calendar access in your Google Account under Security &gt; Third-party connections.</li>
+      <li><b>How data is destroyed</b>: electronic data is deleted from the database in a way that cannot be restored. We do not keep personal information on paper.</li>
     </ul>
 
-    <h2>7. Children's Privacy</h2>
-    <p>The App is not directed to children under 14 and does not knowingly collect their information.</p>
-
-    <h2>8. Security</h2>
+    <h2>8. Your Rights</h2>
     <ul>
-      <li>All network traffic is encrypted via HTTPS</li>
-      <li>Per-user data isolation enforced by Supabase Row-Level Security</li>
-      <li>Secrets (OpenAI, AdMob, etc.) are stored server-side in Edge Functions</li>
+      <li><b>Access, correction, deletion</b>: view, edit and delete your data in the App, or delete your whole account.</li>
+      <li><b>Withdraw AI consent</b>: at any time in Settings &gt; AI.</li>
+      <li><b>Revoke permissions</b>: turn off location, calendar, camera, microphone or notification access in your device settings.</li>
+      <li>For any other request to access, correct, delete or stop processing your data, email us below. We will handle it and reply within 10 days.</li>
     </ul>
 
-    <h2>9. Changes</h2>
-    <p>We will notify you in advance of any material changes via this page and in-app notices.</p>
+    <h2>9. Children</h2>
+    <p>The App is not directed to children under 14 and does not knowingly collect their data.</p>
 
-    <h2>10. Contact</h2>
+    <h2>10. Security</h2>
     <ul>
+      <li>All network traffic is encrypted with HTTPS.</li>
+      <li>Supabase Row-Level Security keeps each user's data separate.</li>
+      <li>Credentials such as AI service keys are kept only on the server (Edge Functions), not in the App.</li>
+    </ul>
+
+    <h2>11. Remedies</h2>
+    <p>Users in Korea can report or seek advice on privacy violations from: Personal Information Dispute Mediation Committee (1833-6972, www.kopico.go.kr), Personal Information Infringement Report Center (118, privacy.kisa.or.kr), Supreme Prosecutors' Office (1301, www.spo.go.kr), Korean National Police Agency (182, ecrm.police.go.kr).</p>
+
+    <h2>12. Changes</h2>
+    <p>We will post changes on this page and announce important ones in the App. If what is sent to the AI changes, the App will ask for your consent again. Previous versions are available in the <a href="https://github.com/JihunLim/thegrid-privacy/commits/main/index.html" target="_blank" rel="noopener">change history</a>.</p>
+
+    <h2>13. Privacy Officer and Contact</h2>
+    <ul>
+      <li>Privacy officer: Jihun Lim (developer)</li>
       <li>Email: <a href="mailto:jihundev94@gmail.com">jihundev94@gmail.com</a></li>
-      <li>Developer: Jihun Lim</li>
     </ul>
-    <p class="meta">This policy complies with the Personal Information Protection Act (Korea) and Apple App Store Review Guidelines 5.1.</p>
+    <p class="meta">This policy follows the Personal Information Protection Act of Korea and Apple App Store Review Guidelines 5.1.</p>
   </section>
 
   <footer>© 2026 Jihun Lim · THE GRID</footer>
